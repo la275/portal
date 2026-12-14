@@ -1,0 +1,548 @@
+{
+  "server": 275,
+  "date": "13 декабря",
+  "eraRows": [
+    {
+      "tag": "COL",
+      "name": "КОЛИЗЕЙ",
+      "top500": 21,
+      "raw": 750,
+      "rank": 1,
+      "ratingPoints": 100
+    },
+    {
+      "tag": "CCCP",
+      "name": "ЯРУССКИЙ",
+      "top500": 51,
+      "raw": 600,
+      "rank": 2,
+      "ratingPoints": 99
+    },
+    {
+      "tag": "ORS",
+      "name": "РусскийДух",
+      "top500": 69,
+      "raw": 525,
+      "rank": 3,
+      "ratingPoints": 98
+    },
+    {
+      "tag": "PWNZ",
+      "name": "PowerfullyOwnZ",
+      "top500": 85,
+      "raw": 490,
+      "rank": 4,
+      "ratingPoints": 97
+    },
+    {
+      "tag": "NOX",
+      "name": "Shadow Warriors",
+      "top500": 99,
+      "raw": 450,
+      "rank": 5,
+      "ratingPoints": 96
+    },
+    {
+      "tag": "MK1",
+      "name": "Братство стали",
+      "top500": 109,
+      "raw": 415,
+      "rank": 6,
+      "ratingPoints": 95
+    },
+    {
+      "tag": "VAL",
+      "name": "VALHALLA",
+      "top500": 125,
+      "raw": 375,
+      "rank": 7,
+      "ratingPoints": 94
+    },
+    {
+      "tag": "AIR",
+      "name": "Атмосфера",
+      "top500": 200,
+      "raw": 340,
+      "rank": 8,
+      "ratingPoints": 93
+    },
+    {
+      "tag": "DRK",
+      "name": "Darkside",
+      "top500": 309,
+      "raw": 300,
+      "rank": 9,
+      "ratingPoints": 92
+    },
+    {
+      "tag": "STBL",
+      "name": "Стабильность.",
+      "top500": 342,
+      "raw": 280,
+      "rank": 10,
+      "ratingPoints": 91
+    },
+    {
+      "tag": "RU7",
+      "name": "Русские Орлы",
+      "top500": 386,
+      "raw": 255,
+      "rank": 11,
+      "ratingPoints": 90
+    },
+    {
+      "tag": "ELD",
+      "name": "Eldea",
+      "top500": 387,
+      "raw": 255,
+      "rank": 12,
+      "ratingPoints": 89
+    },
+    {
+      "tag": "ASH",
+      "name": "ФЕНИКС",
+      "top500": 388,
+      "raw": 255,
+      "rank": 13,
+      "ratingPoints": 88
+    },
+    {
+      "tag": "STI",
+      "name": "PARABELLUM",
+      "top500": 389,
+      "raw": 255,
+      "rank": 14,
+      "ratingPoints": 87
+    },
+    {
+      "tag": "LEGA",
+      "name": "LEGACY",
+      "top500": 390,
+      "raw": 255,
+      "rank": 15,
+      "ratingPoints": 86
+    },
+    {
+      "tag": "FIRE",
+      "name": "Справедливый",
+      "top500": 391,
+      "raw": 255,
+      "rank": 16,
+      "ratingPoints": 85
+    },
+    {
+      "tag": "GBAL",
+      "name": "GLOBAL ALLIANCE",
+      "top500": 392,
+      "raw": 255,
+      "rank": 17,
+      "ratingPoints": 84
+    },
+    {
+      "tag": "NTR",
+      "name": "NUSANTARA",
+      "top500": 393,
+      "raw": 255,
+      "rank": 18,
+      "ratingPoints": 83
+    },
+    {
+      "tag": "AER",
+      "name": "Курорт",
+      "top500": 394,
+      "raw": 255,
+      "rank": 19,
+      "ratingPoints": 82
+    },
+    {
+      "tag": "Lbj",
+      "name": "ДвВладик",
+      "top500": 395,
+      "raw": 255,
+      "rank": 20,
+      "ratingPoints": 81
+    },
+    {
+      "tag": "PHL",
+      "name": "High Society",
+      "top500": 468,
+      "raw": 225,
+      "rank": 21,
+      "ratingPoints": 80
+    },
+    {
+      "tag": "Ign",
+      "name": "LEGION",
+      "top500": 469,
+      "raw": 225,
+      "rank": 22,
+      "ratingPoints": 79
+    },
+    {
+      "tag": "0161",
+      "name": "Rostov",
+      "top500": 470,
+      "raw": 225,
+      "rank": 23,
+      "ratingPoints": 78
+    },
+    {
+      "tag": "asv",
+      "name": "asylum.drm",
+      "top500": 471,
+      "raw": 225,
+      "rank": 24,
+      "ratingPoints": 77
+    },
+    {
+      "tag": "KCD",
+      "name": "KingdomCome",
+      "top500": 472,
+      "raw": 225,
+      "rank": 25,
+      "ratingPoints": 76
+    },
+    {
+      "tag": "Bana",
+      "name": "Banana",
+      "top500": 473,
+      "raw": 225,
+      "rank": 26,
+      "ratingPoints": 75
+    }
+  ],
+  "kvkRows": [
+    {
+      "tag": "COL",
+      "score": 175824455,
+      "players": 20,
+      "rank": 1,
+      "ratingPoints": 100
+    },
+    {
+      "tag": "CCCP",
+      "score": 61226888,
+      "players": 10,
+      "rank": 2,
+      "ratingPoints": 99
+    },
+    {
+      "tag": "ORS",
+      "score": 53357324,
+      "players": 8,
+      "rank": 3,
+      "ratingPoints": 98
+    },
+    {
+      "tag": "ELD",
+      "score": 29075162,
+      "players": 4,
+      "rank": 4,
+      "ratingPoints": 97
+    },
+    {
+      "tag": "PWNZ",
+      "score": 16933501,
+      "players": 3,
+      "rank": 5,
+      "ratingPoints": 96
+    },
+    {
+      "tag": "MK1",
+      "score": 14325203,
+      "players": 3,
+      "rank": 6,
+      "ratingPoints": 95
+    },
+    {
+      "tag": "DRK",
+      "score": 13474007,
+      "players": 3,
+      "rank": 7,
+      "ratingPoints": 94
+    },
+    {
+      "tag": "NOX",
+      "score": 10526433,
+      "players": 2,
+      "rank": 8,
+      "ratingPoints": 93
+    },
+    {
+      "tag": "STI",
+      "score": 6620603,
+      "players": 1,
+      "rank": 9,
+      "ratingPoints": 92
+    },
+    {
+      "tag": "AIR",
+      "score": 4084651,
+      "players": 1,
+      "rank": 10,
+      "ratingPoints": 91
+    }
+  ],
+  "overall": [
+    {
+      "tag": "COL",
+      "name": "КОЛИЗЕЙ",
+      "kvkRank": 1,
+      "kvkPoints": 100,
+      "eraRank": 1,
+      "eraPoints": 100,
+      "total": 200,
+      "overallRank": 1
+    },
+    {
+      "tag": "CCCP",
+      "name": "ЯРУССКИЙ",
+      "kvkRank": 2,
+      "kvkPoints": 99,
+      "eraRank": 2,
+      "eraPoints": 99,
+      "total": 198,
+      "overallRank": 2
+    },
+    {
+      "tag": "ORS",
+      "name": "РусскийДух",
+      "kvkRank": 3,
+      "kvkPoints": 98,
+      "eraRank": 3,
+      "eraPoints": 98,
+      "total": 196,
+      "overallRank": 3
+    },
+    {
+      "tag": "PWNZ",
+      "name": "PowerfullyOwnZ",
+      "kvkRank": 5,
+      "kvkPoints": 96,
+      "eraRank": 4,
+      "eraPoints": 97,
+      "total": 193,
+      "overallRank": 4
+    },
+    {
+      "tag": "MK1",
+      "name": "Братство стали",
+      "kvkRank": 6,
+      "kvkPoints": 95,
+      "eraRank": 6,
+      "eraPoints": 95,
+      "total": 190,
+      "overallRank": 5
+    },
+    {
+      "tag": "NOX",
+      "name": "Shadow Warriors",
+      "kvkRank": 8,
+      "kvkPoints": 93,
+      "eraRank": 5,
+      "eraPoints": 96,
+      "total": 189,
+      "overallRank": 6
+    },
+    {
+      "tag": "ELD",
+      "name": "Eldea",
+      "kvkRank": 4,
+      "kvkPoints": 97,
+      "eraRank": 12,
+      "eraPoints": 89,
+      "total": 186,
+      "overallRank": 7
+    },
+    {
+      "tag": "DRK",
+      "name": "Darkside",
+      "kvkRank": 7,
+      "kvkPoints": 94,
+      "eraRank": 9,
+      "eraPoints": 92,
+      "total": 186,
+      "overallRank": 8
+    },
+    {
+      "tag": "AIR",
+      "name": "Атмосфера",
+      "kvkRank": 10,
+      "kvkPoints": 91,
+      "eraRank": 8,
+      "eraPoints": 93,
+      "total": 184,
+      "overallRank": 9
+    },
+    {
+      "tag": "STI",
+      "name": "PARABELLUM",
+      "kvkRank": 9,
+      "kvkPoints": 92,
+      "eraRank": 14,
+      "eraPoints": 87,
+      "total": 179,
+      "overallRank": 10
+    },
+    {
+      "tag": "VAL",
+      "name": "VALHALLA",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 7,
+      "eraPoints": 94,
+      "total": 94,
+      "overallRank": 11
+    },
+    {
+      "tag": "STBL",
+      "name": "Стабильность.",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 10,
+      "eraPoints": 91,
+      "total": 91,
+      "overallRank": 12
+    },
+    {
+      "tag": "RU7",
+      "name": "Русские Орлы",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 11,
+      "eraPoints": 90,
+      "total": 90,
+      "overallRank": 13
+    },
+    {
+      "tag": "ASH",
+      "name": "ФЕНИКС",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 13,
+      "eraPoints": 88,
+      "total": 88,
+      "overallRank": 14
+    },
+    {
+      "tag": "LEGA",
+      "name": "LEGACY",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 15,
+      "eraPoints": 86,
+      "total": 86,
+      "overallRank": 15
+    },
+    {
+      "tag": "FIRE",
+      "name": "Справедливый",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 16,
+      "eraPoints": 85,
+      "total": 85,
+      "overallRank": 16
+    },
+    {
+      "tag": "GBAL",
+      "name": "GLOBAL ALLIANCE",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 17,
+      "eraPoints": 84,
+      "total": 84,
+      "overallRank": 17
+    },
+    {
+      "tag": "NTR",
+      "name": "NUSANTARA",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 18,
+      "eraPoints": 83,
+      "total": 83,
+      "overallRank": 18
+    },
+    {
+      "tag": "AER",
+      "name": "Курорт",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 19,
+      "eraPoints": 82,
+      "total": 82,
+      "overallRank": 19
+    },
+    {
+      "tag": "Lbj",
+      "name": "ДвВладик",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 20,
+      "eraPoints": 81,
+      "total": 81,
+      "overallRank": 20
+    },
+    {
+      "tag": "PHL",
+      "name": "High Society",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 21,
+      "eraPoints": 80,
+      "total": 80,
+      "overallRank": 21
+    },
+    {
+      "tag": "Ign",
+      "name": "LEGION",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 22,
+      "eraPoints": 79,
+      "total": 79,
+      "overallRank": 22
+    },
+    {
+      "tag": "0161",
+      "name": "Rostov",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 23,
+      "eraPoints": 78,
+      "total": 78,
+      "overallRank": 23
+    },
+    {
+      "tag": "asv",
+      "name": "asylum.drm",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 24,
+      "eraPoints": 77,
+      "total": 77,
+      "overallRank": 24
+    },
+    {
+      "tag": "KCD",
+      "name": "KingdomCome",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 25,
+      "eraPoints": 76,
+      "total": 76,
+      "overallRank": 25
+    },
+    {
+      "tag": "Bana",
+      "name": "Banana",
+      "kvkRank": null,
+      "kvkPoints": 0,
+      "eraRank": 26,
+      "eraPoints": 75,
+      "total": 75,
+      "overallRank": 26
+    }
+  ]
+}
