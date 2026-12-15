@@ -491,6 +491,39 @@ header,.site-header{position:relative!important}
 @media(max-width:600px){
  .numbered-list>li,.steps>li,.rules ol>li{grid-template-columns:24px minmax(0,1fr)!important;gap:9px!important;padding:10px 0!important}
 }
+
+/* Clear group separators in the combined ranking table */
+.overall-table thead tr:first-child th.group-kvk,
+.overall-table thead tr:first-child th.group-era,
+.overall-table thead tr:first-child th.group-total{border-left:2px solid #8E8B84!important}
+.overall-table thead tr:first-child th.group-kvk{border-right:2px solid #8E8B84!important}
+.overall-table thead tr:nth-child(2) th.kvk-start,
+.overall-table thead tr:nth-child(2) th.era-start,
+.overall-table tbody td:nth-child(3),
+.overall-table tbody td:nth-child(5),
+.overall-table tbody td:nth-child(7){border-left:2px solid #C2BDB4!important}
+.overall-table tbody td:nth-child(4){border-right:2px solid #C2BDB4!important}
+
+
+/* Combined ranking: make alliance position the first visual anchor */
+.overall-table th.place-head{
+ background:#E5E1D9!important;color:#FFFFFF!important;
+ border-right:2px solid #BDB6AA!important;
+ font-size:.68rem!important;letter-spacing:.015em!important;
+}
+.overall-table tbody td.rank-cell{
+ background:#EAE6DF!important;color:#30343A!important;
+ font-size:1rem!important;font-weight:850!important;
+ text-align:center!important;vertical-align:middle!important;
+ border-right:2px solid #C2BDB4!important;
+ font-variant-numeric:tabular-nums!important;
+}
+.overall-table tbody tr:nth-child(even) td.rank-cell{background:#E2DED6!important}
+.overall-table tbody td.tag-cell{font-weight:800!important;color:#30343A!important}
+@media(max-width:600px){
+ .overall-table th.place-head{font-size:.62rem!important}
+ .overall-table tbody td.rank-cell{font-size:.95rem!important}
+}
 </style>
 </head>
 <body>
@@ -575,7 +608,7 @@ header,.site-header{position:relative!important}
    <colgroup><col><col><col><col><col><col><col></colgroup>
    <thead>
     <tr>
-     <th rowspan="2"></th>
+     <th rowspan="2" class="place-head">ТОП</th>
      <th rowspan="2" class="tag-cell">Альянс</th>
      <th colspan="2" class="group-head group-kvk">КВК</th>
      <th colspan="2" class="group-head group-era">Эра</th>
