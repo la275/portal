@@ -313,6 +313,72 @@ tbody tr:hover td{background:#E3E0DA!important}
 .period-status{font-size:.72rem;color:#77746E}
 @media(max-width:600px){.period-control{gap:7px}.period-control label{width:100%}.period-control select{width:100%;font-size:.82rem}.period-status{font-size:.68rem}}
 
+
+/* Unified three-tab navigation across all portal pages */
+.primary-nav{
+ display:flex!important;justify-content:space-between!important;gap:0!important;
+ margin-top:22px!important;padding:0!important;background:transparent!important;
+ border:0!important;border-bottom:1px solid #D7D4CE!important;border-radius:0!important;
+ overflow:visible!important;
+}
+.primary-nav a{
+ flex:1 1 0!important;min-width:0!important;display:block!important;
+ text-align:center!important;padding:12px 4px!important;background:transparent!important;
+ border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;
+ box-shadow:none!important;color:#77746E!important;text-decoration:none!important;
+ font-size:clamp(.65rem,2.65vw,.86rem)!important;font-weight:680!important;
+ white-space:nowrap!important;
+}
+.primary-nav a[aria-current="page"]{
+ background:transparent!important;color:#30343A!important;
+ border-bottom:2px solid #A28B70!important;
+}
+@media(max-width:380px){
+ .primary-nav a{font-size:.64rem!important;padding:11px 2px!important}
+}
+
+
+/* FINAL SHARED PORTAL DESIGN — warm graphite / bronze */
+:root{--ink:#30343A;--muted:#77746E;--line:#D7D4CE;--line-strong:#C9C5BE;--surface:#FAF9F7;--stone:#E8E6E2;--accent:#A28B70}
+html,body{background:#F1F0ED!important;color:var(--ink)!important}
+header,.site-header{background:#F1F0ED!important;border-bottom:1px solid var(--line)!important}
+.eyebrow{color:var(--muted)!important}
+h1,h2,.section h2{color:var(--ink)!important}
+.subtitle,.lead,.section-lead,.summary,.caption,footer{color:var(--muted)!important}
+.primary-nav{display:flex!important;justify-content:space-between!important;gap:0!important;margin-top:22px!important;padding:0!important;background:transparent!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;overflow:visible!important}
+.primary-nav a{flex:1 1 0!important;min-width:0!important;display:block!important;text-align:center!important;padding:12px 4px!important;background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;box-shadow:none!important;color:var(--muted)!important;text-decoration:none!important;font-size:clamp(.65rem,2.65vw,.86rem)!important;font-weight:680!important;white-space:nowrap!important}
+.primary-nav a[aria-current="page"]{background:transparent!important;color:var(--ink)!important;border-bottom:2px solid var(--accent)!important}
+.quick-nav{display:flex!important;justify-content:flex-start!important;flex-wrap:wrap!important;gap:22px!important;margin:0 0 17px!important;padding:0 0 10px!important;border:0!important;border-bottom:1px solid var(--line)!important}
+.quick-nav a{display:block!important;padding:9px 0 8px!important;background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;color:#5C5852!important;text-decoration:none!important;font-size:.84rem!important;font-weight:680!important}
+.quick-nav a:hover,.quick-nav a:focus-visible{color:var(--ink)!important;border-bottom-color:var(--accent)!important;background:transparent!important}
+main{color:var(--ink)!important}
+.intro{color:#56534E!important;border-color:var(--line)!important}
+.section{border-color:var(--line)!important}
+.section-index,.index{background:transparent!important;border:0!important;border-radius:0!important;color:var(--accent)!important;padding:2px 0!important;font-size:.72rem!important;font-weight:800!important}
+.panel,.explain,.score-method{background:var(--surface)!important;border:1px solid #D0CCC5!important;border-radius:0!important;box-shadow:none!important;color:#4D4B47!important}
+.panel strong,.explain strong,.explain-title,.score-method-title{color:var(--ink)!important}
+.note,.source{background:var(--stone)!important;border-left:3px solid var(--accent)!important;border-radius:0!important;color:#4D4B47!important}
+.table-wrap{background:var(--surface)!important;border:1px solid #D0CCC5!important;border-radius:0!important;box-shadow:none!important}
+table{background:var(--surface)!important}
+th,.overall-table .group-head,.overall-table .sub-head{background:var(--ink)!important;color:#F1F0ED!important;border-color:#55585C!important}
+td{background:var(--surface)!important;color:var(--ink)!important;border-bottom:1px solid var(--line)!important}
+tbody tr:nth-child(even) td{background:var(--stone)!important}
+tbody tr:hover td{background:#E2DED7!important}
+.rank-cell,tbody tr:nth-child(-n+3) td:first-child,.yes{color:var(--accent)!important}
+.tag-cell{color:var(--ink)!important}
+.score-item{background:var(--stone)!important;border:1px solid #D0CCC5!important;border-radius:0!important}
+.score-item b{color:#5C5145!important}.score-total{background:#DED8CF!important;border-color:#BDB4A8!important}.score-total b{color:var(--ink)!important}
+.period-control{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:7px!important;margin:17px 0 20px!important;padding:13px 0 15px!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.period-control label{font-size:.76rem!important;color:var(--muted)!important;font-weight:750!important;letter-spacing:.04em!important;text-transform:uppercase!important}
+.period-control select{width:100%!important;max-width:100%!important;padding:10px 12px!important;border:1px solid #C9C6C0!important;border-radius:0!important;background:var(--surface)!important;color:var(--ink)!important;font-family:inherit!important;font-size:.88rem!important;font-weight:650!important}
+.period-status{font-size:.72rem!important;color:var(--muted)!important}
+/* Numbered content uses a consistent two-column 01 / text layout */
+.numbered-list{list-style:none!important;counter-reset:portal-list!important;margin:0!important;padding:0!important}
+.numbered-list>li{counter-increment:portal-list!important;display:grid!important;grid-template-columns:30px minmax(0,1fr)!important;gap:10px!important;align-items:start!important;padding:12px 0!important;border-bottom:1px solid var(--line)!important}
+.numbered-list>li:last-child{border-bottom:0!important}
+.numbered-list>li::before{content:counter(portal-list,decimal-leading-zero)!important;color:var(--accent)!important;font-size:.76rem!important;font-weight:800!important;font-variant-numeric:tabular-nums!important;padding-top:2px!important}
+@media(max-width:600px){.primary-nav{margin-top:16px!important}.primary-nav a{font-size:clamp(.63rem,2.55vw,.78rem)!important;padding:11px 2px!important}.quick-nav{gap:17px!important;margin-bottom:14px!important}.quick-nav a{font-size:.78rem!important}.period-control{margin:14px 0 17px!important}.numbered-list>li{grid-template-columns:27px minmax(0,1fr)!important;gap:9px!important;padding:10px 0!important}.wrap{width:min(100% - 26px,960px)!important}}
+
 </style>
 </head>
 <body>
@@ -321,11 +387,6 @@ tbody tr:hover td{background:#E3E0DA!important}
   <div class="eyebrow">LA 275 · PORTAL</div>
   <h1>Рейтинг альянсов</h1>
   <div class="subtitle">КВК и Эра Возрождения</div>
-  <div class="period-control">
-   <label for="periodSelect">Дата рейтинга</label>
-   <select id="periodSelect" aria-label="Выбрать дату рейтинга"><option>Загрузка дат…</option></select>
-   <span class="period-status" id="periodStatus">Последнее опубликованное обновление</span>
-  </div>
   <nav class="primary-nav" aria-label="Главные разделы">
    <a href="../ranking/" aria-current="page">Рейтинги</a>
    <a href="../cities/">Города</a>
@@ -338,6 +399,11 @@ tbody tr:hover td{background:#E3E0DA!important}
 </header>
 <main class="wrap">
  <div class="intro"><strong>Как устроен рейтинг?</strong> Сначала показаны результаты КВК и Эры Возрождения по отдельности. В заключительном разделе места переводятся в баллы, которые складываются в общий результат.</div>
+  <div class="period-control">
+   <label for="periodSelect">Дата рейтинга</label>
+   <select id="periodSelect" aria-label="Выбрать дату рейтинга"><option>Загрузка дат…</option></select>
+   <span class="period-status" id="periodStatus">Последнее опубликованное обновление</span>
+  </div>
 
  <section id="kvk" class="section">
   <div class="section-head"><div><h2>Рейтинг КВК</h2><div class="section-lead">Итог войны королевств · сервер 275</div></div><span class="section-index">01 / 03</span></div>
