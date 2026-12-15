@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#30343A">
+<title>LA 275 Portal — Правила сервера</title>
+<style>
+:root{--ink:#30343A;--muted:#77746E;--line:#D7D4CE;--paper:#F1F0ED;--surface:#FAF9F7;--stone:#E5E3DF;--bronze:#A28B70}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(100% - 32px,900px);margin:0 auto}
+header{background:var(--surface);border-bottom:1px solid var(--line)}
+.head{padding:25px 0 0}
+.eyebrow{font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;font-weight:750;color:var(--muted)}
+h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.08;letter-spacing:-.04em;margin:9px 0 7px;font-weight:760}
+.subtitle{font-size:.94rem;color:var(--muted);line-height:1.5}
+nav{display:flex;gap:0;margin-top:22px;border-bottom:1px solid var(--line);overflow-x:auto}
+nav a{display:block;padding:12px 15px;color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:680;white-space:nowrap;border-bottom:2px solid transparent}
+nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--bronze)}
+main{padding:25px 0 48px}
+.intro{font-size:.98rem;line-height:1.6;margin:0 0 19px;padding:15px 17px;background:var(--stone);border-left:3px solid var(--bronze)}
+ol{list-style:none;counter-reset:rules;padding:0;margin:0}
+li{counter-increment:rules;display:grid;grid-template-columns:34px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid var(--line);font-size:.95rem;line-height:1.58}
+li::before{content:counter(rules,decimal-leading-zero);font-size:.76rem;font-weight:800;color:var(--bronze);padding-top:2px;font-variant-numeric:tabular-nums}
+footer{padding-top:18px;color:var(--muted);font-size:.8rem;line-height:1.5}
+@media(max-width:520px){.wrap{width:min(100% - 24px,900px)}nav a{padding:11px 10px;font-size:.8rem}li{grid-template-columns:28px 1fr;gap:9px;font-size:.91rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap head">
+<div class="eyebrow">LA 275 · PORTAL</div>
+<h1>Правила сервера</h1>
+<div class="subtitle">Общие правила взаимодействия игроков и альянсов сервера 275</div>
+<nav class="primary-nav" aria-label="Главные разделы">
+<a href="../ranking/">Рейтинги</a>
+<a href="../cities/">Города</a>
+<a href="../rules/" aria-current="page">Правила сервера</a>
+</nav>
+</div></header>
+<main class="wrap">
+<p class="intro"><strong>Главная цель правил — развитие и усиление сервера, получение максимальной боевой силы на межсерверных событиях.</strong></p>
+<ol>
+<li>Запрещено грабить караваны и тайные операции игроков своего сервера.</li>
+<li>Запрещено сжигать игроков или альянсы за нарушения, указанные в пункте 1. Конфликты рассматриваются руководством альянсов.</li>
+<li>Запрещено использовать разведку и атаковать игроков, входящих в любой альянс сервера. Правило распространяется также на ресурсные плитки.</li>
+<li>За использование разведки игрок исключается из альянса на один день и может быть сожжён по усмотрению потерпевшего.</li>
+<li>За поджог святилища игрок исключается из альянса на пять дней и сжигается потерпевшим игроком.</li>
+<li>При атаке на ресурсной плитке конфликт может быть урегулирован участниками посредством аналогичного нападения по взаимной договорённости. О такой акции стороны должны уведомить руководство своих альянсов.</li>
+<li>Перед отправкой отряда на сбор ресурсов необходимо убедиться, что на выбранной плитке нет конфликта с другими игроками.</li>
+<li>При неоднократном нарушении правил сервера (три раза; пункт 3 в этот подсчёт не входит) игрок исключается из альянса с запретом на вступление в любой альянс NAP сроком на три дня.</li>
+<li>Если игрок выходит из своего альянса и нападает на игроков любых альянсов сервера, его запрещено принимать в ТОП-20 в течение двух недель.</li>
+<li>Если нападение на святилище совершил игрок ранга R5/R4, к указанным мерам добавляется запрет на вступление в руководство альянса и обязательное пребывание в ранге R1 в течение одного месяца.</li>
+</ol>
+<footer>Правила направлены на предотвращение внутренних конфликтов и укрепление боеспособности сервера.</footer>
+</main>
+</body>
+</html>
