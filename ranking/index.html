@@ -524,6 +524,40 @@ header,.site-header{position:relative!important}
  .overall-table th.place-head{font-size:.62rem!important}
  .overall-table tbody td.rank-cell{font-size:.95rem!important}
 }
+
+/* Final mobile refinement: readable TOP column and restrained group separators */
+.overall-table{width:100%!important;table-layout:fixed!important;border-collapse:collapse!important}
+.overall-table col:nth-child(1){width:10%!important}
+.overall-table col:nth-child(2){width:16%!important}
+.overall-table col:nth-child(3){width:11%!important}
+.overall-table col:nth-child(4){width:14%!important}
+.overall-table col:nth-child(5){width:11%!important}
+.overall-table col:nth-child(6){width:14%!important}
+.overall-table col:nth-child(7){width:24%!important}
+.overall-table th,.overall-table td{box-sizing:border-box!important;padding-left:4px!important;padding-right:4px!important}
+.overall-table th.place-head{background:#E8E5DF!important;color:#30343A!important;border-right:1px solid #D8D5CF!important;font-size:.7rem!important;letter-spacing:0!important;white-space:nowrap!important;text-align:center!important}
+.overall-table tbody td.rank-cell{background:#F0EEE9!important;color:#30343A!important;font-size:1rem!important;font-weight:800!important;text-align:center!important;border-right:1px solid #D8D5CF!important}
+.overall-table tbody tr:nth-child(even) td.rank-cell{background:#E9E6E0!important}
+.overall-table thead tr:first-child th.group-kvk,.overall-table thead tr:first-child th.group-era,.overall-table thead tr:first-child th.group-total{border-left:1px solid #CFCBC3!important}
+.overall-table thead tr:first-child th.group-kvk{border-right:1px solid #CFCBC3!important}
+.overall-table thead tr:nth-child(2) th.kvk-start,.overall-table thead tr:nth-child(2) th.era-start,.overall-table tbody td:nth-child(3),.overall-table tbody td:nth-child(5),.overall-table tbody td:nth-child(7){border-left:1px solid #D8D5CF!important}
+.overall-table tbody td:nth-child(4){border-right:1px solid #D8D5CF!important}
+@media(max-width:600px){
+ .overall-table th.place-head{font-size:.64rem!important;padding-left:2px!important;padding-right:2px!important}
+ .overall-table tbody td.rank-cell{font-size:.9rem!important}
+ .overall-table th,.overall-table td{padding-left:3px!important;padding-right:3px!important}
+}
+
+
+/* Unified dark table header; TOP spans the rank and alliance columns */
+.overall-table thead th{background:#30343A!important;color:#FFFFFF!important;border-color:#555A61!important}
+.overall-table thead th.top-group-head{background:#30343A!important;color:#FFFFFF!important;text-align:center!important;vertical-align:middle!important;font-weight:750!important;letter-spacing:.02em!important}
+.overall-table thead tr:first-child th.group-kvk,
+.overall-table thead tr:first-child th.group-era,
+.overall-table thead tr:first-child th.group-total{background:#30343A!important;color:#FFFFFF!important}
+.overall-table thead tr:nth-child(2) th{background:#30343A!important;color:#FFFFFF!important}
+.overall-table col:nth-child(1){width:10%!important}
+.overall-table col:nth-child(2){width:16%!important}
 </style>
 </head>
 <body>
@@ -608,8 +642,7 @@ header,.site-header{position:relative!important}
    <colgroup><col><col><col><col><col><col><col></colgroup>
    <thead>
     <tr>
-     <th rowspan="2" class="place-head">ТОП</th>
-     <th rowspan="2" class="tag-cell">Альянс</th>
+     <th rowspan="2" colspan="2" class="top-group-head">ТОП</th>
      <th colspan="2" class="group-head group-kvk">КВК</th>
      <th colspan="2" class="group-head group-era">Эра</th>
      <th rowspan="2" class="group-head group-total">Итого</th>
