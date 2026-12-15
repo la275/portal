@@ -8,6 +8,93 @@
 main{padding:23px 0 48px}.intro{color:#435361;font-size:.94rem;line-height:1.58;padding:0 0 18px;border-bottom:1px solid var(--line-strong)}.intro strong{color:#1d2933}.section{padding:23px 0 25px;border-bottom:1px solid var(--line-strong)}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}h2{font-size:1.24rem;letter-spacing:-.025em;font-weight:780;margin:0;color:#1d2933}.lead{font-size:.84rem;color:#596875;margin-top:4px}.index{flex:none;color:#405565;background:#e5ebef;border:1px solid #cbd5dc;border-radius:4px;padding:4px 7px;font-size:.68rem;font-weight:800}.panel{background:#fff;border:1px solid #cbd5dc;border-radius:7px;padding:15px 16px;color:#40515e;font-size:.9rem;line-height:1.55}.panel strong{color:#1d2933}ol,ul{margin:8px 0 0;padding-left:22px}li{padding:3px 0 3px 2px}.note{margin-top:12px;padding:12px 14px;background:#e5edf2;border-left:3px solid #315f80;color:#354b5b;font-size:.88rem;line-height:1.5}.table-wrap{overflow-x:auto;border:1px solid #bdc9d2;border-radius:7px;background:#fff}table{width:100%;border-collapse:collapse;min-width:0;font-size:.84rem;font-variant-numeric:tabular-nums}th,td{padding:8px 9px;text-align:center;border-bottom:1px solid #d5dde3;border-right:1px solid #d5dde3}th{background:#e5ebef;color:#304454;font-weight:800}td{color:#344653}th:first-child,td:first-child{text-align:left;font-weight:750}tr:nth-child(even) td{background:#f6f8f9}tr:last-child td{border-bottom:0}th:last-child,td:last-child{border-right:0}.yes{color:#245b7e;font-weight:850}.no{color:#7b8790}.caption{font-size:.83rem;color:#435361;margin:9px 0 0;line-height:1.5}footer{padding:20px 0;color:#65737e;font-size:.76rem}
 @media(max-width:600px){.wrap{width:min(100% - 26px,960px)}.head{padding-top:20px}h1{font-size:1.75rem}.subtitle{font-size:.88rem}.primary-nav{gap:6px;margin-top:16px;padding:6px}.primary-nav a{font-size:.82rem;padding:10px 6px}main{padding-top:18px}.intro{font-size:.86rem}.section{padding:19px 0 21px}h2{font-size:1.08rem}.panel{font-size:.83rem;padding:12px}.note{font-size:.81rem;padding:10px 11px}table{font-size:.71rem;table-layout:fixed}th,td{padding:7px 3px}th:first-child,td:first-child{width:25%;white-space:nowrap}.access-table th:first-child,.access-table td:first-child{width:26%}.access-table th:nth-child(2),.access-table td:nth-child(2){width:50%}.access-table th:nth-child(3),.access-table td:nth-child(3){width:24%}.compact-table:not(.access-table) th:not(:first-child),.compact-table:not(.access-table) td:not(:first-child){width:12.5%}.compact-table th{font-size:.67rem}.compact-table td{font-size:.7rem}.caption{font-size:.77rem}}
 @media(max-width:370px){.wrap{width:calc(100% - 18px)}.compact-table th{font-size:.61rem;padding:6px 2px}.compact-table td{font-size:.65rem;padding:6px 2px}}
+
+/* Unified editorial portal design: strong hierarchy, restrained palette */
+:root{
+ --ink:#17232d;--muted:#586570;--line:#d8dee3;--line-strong:#b9c3cb;
+ --surface:#ffffff;--surface-soft:#f5f7f8;--accent:#315c73;--accent-soft:#e8eef2;
+}
+body{background:#f7f8f9;color:var(--ink)}
+.site-header,header{background:#fff;border-bottom:1px solid #cbd3d9}
+.eyebrow{color:#53616c}
+h1,h2,.section h2{color:#17232d}
+.subtitle,.section-lead,.lead{color:#596671}
+.primary-nav{background:#fff;border:1px solid #cbd3d9;border-radius:7px;padding:4px;gap:4px}
+.primary-nav a{background:#f3f5f6;color:#34434e;border:1px solid transparent;border-radius:4px}
+.primary-nav a[aria-current="page"]{background:#315c73;color:#fff;border-color:#315c73;box-shadow:none}
+.quick-nav{border-bottom:1px solid #d5dce1}
+.quick-nav a{background:#fff;border-color:#cbd3d9;color:#34434e;border-radius:4px}
+.quick-nav a:hover{background:#edf2f5;color:#244b62}
+.intro{color:#34434e;border-color:#cbd3d9}
+.source{background:#eef2f4;border-left-color:#718b9b;color:#43515c;border-radius:0}
+.explain,.panel,.score-method{background:#fff;border:1px solid #cbd3d9;border-radius:6px;box-shadow:0 1px 2px rgba(20,35,48,.035)}
+.explain-title,.score-method-title{color:#253642}
+.table-wrap{background:#fff;border:1px solid #bfc9d0;border-radius:6px;overflow-x:auto;box-shadow:0 1px 2px rgba(20,35,48,.035)}
+table{background:#fff}
+th{background:#293b49!important;color:#fff!important;border-bottom:1px solid #293b49!important;border-right:1px solid rgba(255,255,255,.16)!important;font-weight:720}
+td{background:#fff;color:#202d37;border-bottom:1px solid #dce2e6;border-right:0;font-weight:560}
+tbody tr:nth-child(even) td{background:#f7f9fa}
+tbody tr:hover td{background:#edf2f5}
+tbody tr:nth-child(-n+3) td:first-child{color:#315c73;font-weight:800}
+.rank-cell{color:#65727c}
+.tag-cell{color:#1d2b35;font-weight:780}
+.overall-table .group-head,.overall-table .sub-head{background:#293b49!important;color:#fff!important}
+.overall-table .group-kvk,.overall-table .group-era,.overall-table .group-total,.overall-table .kvk-start,.overall-table .era-start,.overall-table .total-col{border-left:1px solid #c8d1d7;border-right:0}
+.overall-table .total-col{color:#1d2b35;font-weight:850}
+.summary,.caption{color:#596671}
+.score-item{background:#f3f6f7;border:1px solid #d5dde2;border-radius:4px}
+.score-item b{color:#29485d}
+.score-total{background:#e8eef2;border-color:#c4d0d8}
+.score-total b{color:#29485d}
+.section{border-bottom:1px solid #cbd3d9}
+.section-index,.index{background:#edf1f3;border:1px solid #d5dde2;color:#43515c;border-radius:4px}
+.note{background:#eef2f4;border-left-color:#718b9b;color:#34434e}
+.yes{color:#315c73}.no{color:#8a949c}
+@media(max-width:600px){
+ .primary-nav a{background:#f3f5f6}
+ .primary-nav a[aria-current="page"]{background:#315c73}
+ th{font-size:.64rem}
+ td{font-size:.74rem}
+ .table-wrap{border-radius:5px}
+}
+
+
+/* LA 275 Portal — warm graphite theme */
+:root{--ink:#30343A;--muted:#77746E;--line:#D8D5D0;--line-strong:#BDB9B2;--surface:#FBFAF8;--surface-soft:#E8E6E2;--accent:#A28B70;--accent-soft:#EDE7DF}
+html,body{background:#F1F0ED;color:#30343A}
+header,.site-header{background:#F1F0ED;border-bottom:1px solid #BDB9B2}
+.eyebrow{color:#77746E}
+h1,h2,.section h2{color:#30343A}
+.subtitle,.lead,.section-lead{color:#77746E}
+.primary-nav{background:#E5E3DF;border:1px solid #D0CCC5;border-radius:0;padding:3px;gap:3px}
+.primary-nav a{background:transparent;color:#4D4B47;border:0;border-radius:0}
+.primary-nav a[aria-current="page"]{background:#30343A;color:#F1F0ED;box-shadow:none}
+.quick-nav a{background:#FBFAF8;border:1px solid #D0CCC5;color:#4D4B47;border-radius:0}
+.quick-nav a[aria-current="true"],.quick-nav a.active{background:#30343A;color:#F1F0ED}
+.intro{color:#4D4B47;border-color:#BDB9B2}
+.section{border-color:#D0CCC5}
+.panel,.explain,.score-method{background:#FBFAF8;border:1px solid #D0CCC5;border-radius:0;box-shadow:none;color:#4D4B47}
+.panel strong,.explain strong{color:#30343A}
+.note,.source{background:#E8E6E2;border-left:3px solid #A28B70;border-radius:0;color:#4D4B47}
+.table-wrap{background:#FBFAF8;border:1px solid #D0CCC5;border-radius:0;box-shadow:none;overflow-x:auto}
+table{background:#FBFAF8}
+th,.overall-table .group-head,.overall-table .sub-head{background:#30343A!important;color:#F1F0ED!important;border-color:#55585C!important;font-weight:750}
+td{background:#FBFAF8;color:#30343A;border-bottom:1px solid #D8D5D0;border-right:0}
+tbody tr:nth-child(even) td{background:#E8E6E2}
+tbody tr:hover td{background:#E2DED7}
+tbody tr:nth-child(-n+3) td:first-child,.rank-cell,.yes{color:#8B755B;font-weight:800}
+.tag-cell{color:#30343A}
+.overall-table .group-kvk,.overall-table .group-era,.overall-table .group-total,.overall-table .kvk-start,.overall-table .era-start,.overall-table .total-col{border-left:1px solid #C9C4BC}
+.overall-table .total-col{color:#30343A}
+.summary,.caption,footer{color:#77746E}
+.score-item{background:#E8E6E2;border:1px solid #D0CCC5;border-radius:0}
+.score-item b{color:#5C5145}
+.score-total{background:#DED8CF;border-color:#BDB4A8}
+.score-total b{color:#30343A}
+.index,.section-index{background:#E5E3DF;border:1px solid #D0CCC5;color:#5C5852;border-radius:0}
+.yes{color:#8B755B}.no{color:#9A9690}
+@media(max-width:600px){.primary-nav a{border-radius:0}.table-wrap{border-radius:0}}
+
 </style></head><body><header><div class="wrap head"><div class="eyebrow">LA 275 · PORTAL</div><h1>Распределение городов</h1><div class="subtitle">Порядок определения рейтинга и действующие правила распределения</div><nav class="primary-nav" aria-label="Главные разделы"><a href="../ranking/">Рейтинги</a><a href="../cities/" aria-current="page">Города</a></nav></div></header>
 <main class="wrap"><div class="intro">На этой странице собраны порядок определения рейтинга альянсов и действующие правила распределения городов.</div>
 <section class="section"><div class="section-head"><div><h2>Общий порядок</h2><div class="lead">Как формируется рейтинг для распределения</div></div><span class="index">01</span></div><div class="panel"><ol><li>Еженедельный рейтинг обновляется по воскресеньям по итогам прошедшей недели.</li><li>В период Эры Возрождения учитываются КВК, рейтинг альянса в Эре и другие рейтинговые события Эры, которые могут повлиять на положение альянса в рейтинге Эры.</li><li>По завершении Эры НАП определит, на основании какого рейтинга будет проводиться распределение городов. Решение и дальнейший порядок будут объявлены отдельно.</li></ol></div><div class="note"><strong>Важно:</strong> изменение критерия определения места альянса не меняет действующие правила распределения: количество городов, гарантии, допустимые уровни и очерёдность выбора.</div></section>
