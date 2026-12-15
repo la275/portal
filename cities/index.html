@@ -150,7 +150,7 @@ tbody tr:hover td{background:#E3E0DA!important}
 .panel ol{counter-reset:city-step}
 .panel ol li{counter-increment:city-step;display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:10px;align-items:start;padding:9px 0!important;border-bottom:1px solid #D7D4CE;line-height:1.55}
 .panel ol li:last-child{border-bottom:0}
-.panel ol li::before{content:counter(city-step,decimal-leading-zero);color:#A28B70;font-size:.76rem;font-weight:800;font-variant-numeric:tabular-nums;padding-top:2px}
+.panel ol li::before{content:counter(city-step,decimal);color:#A28B70;font-size:.76rem;font-weight:800;font-variant-numeric:tabular-nums;padding-top:2px}
 .panel ul{counter-reset:city-bullet}
 .panel ul li{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:10px;padding:8px 0!important;border-bottom:1px solid #D7D4CE;line-height:1.5}
 .panel ul li:last-child{border-bottom:0}
@@ -225,17 +225,56 @@ tbody tr:hover td{background:#E2DED7!important}
 .period-status{font-size:.72rem!important;color:var(--muted)!important}
 /* Numbered content uses a consistent two-column 01 / text layout */
 .numbered-list{list-style:none!important;counter-reset:portal-list!important;margin:0!important;padding:0!important}
-.numbered-list>li{counter-increment:portal-list!important;display:grid!important;grid-template-columns:30px minmax(0,1fr)!important;gap:10px!important;align-items:start!important;padding:12px 0!important;border-bottom:1px solid var(--line)!important}
+.numbered-list>li{counter-increment:portal-list!important;display:grid!important;grid-template-columns:22px minmax(0,1fr)!important;gap:12px!important;align-items:start!important;padding:12px 14px!important;border-bottom:1px solid var(--line)!important}
 .numbered-list>li:last-child{border-bottom:0!important}
-.numbered-list>li::before{content:counter(portal-list,decimal-leading-zero)!important;color:var(--accent)!important;font-size:.76rem!important;font-weight:800!important;font-variant-numeric:tabular-nums!important;padding-top:2px!important}
+.numbered-list>li::before{content:counter(portal-list,decimal)!important;color:var(--accent)!important;font-size:.76rem!important;font-weight:800!important;font-variant-numeric:tabular-nums!important;padding-top:2px!important}
 @media(max-width:600px){.primary-nav{margin-top:16px!important}.primary-nav a{font-size:clamp(.63rem,2.55vw,.78rem)!important;padding:11px 2px!important}.quick-nav{gap:17px!important;margin-bottom:14px!important}.quick-nav a{font-size:.78rem!important}.period-control{margin:14px 0 17px!important}.numbered-list>li{grid-template-columns:27px minmax(0,1fr)!important;gap:9px!important;padding:10px 0!important}.wrap{width:min(100% - 26px,960px)!important}}
 
-</style></head><body><header><div class="wrap head"><div class="eyebrow">LA 275 · PORTAL</div><h1>Распределение городов</h1><div class="subtitle">Порядок определения рейтинга и действующие правила распределения</div><nav class="primary-nav" aria-label="Главные разделы"><a href="../ranking/">Рейтинги</a><a href="../cities/" aria-current="page">Города</a><a href="../rules/">Правила сервера</a></nav></div></header>
+
+/* Lightened neutral palette: brighter canvas and clearer table contrast */
+:root{--paper:#FAF9F7;--surface:#FFFFFF;--surface-soft:#F5F4F1;--stone:#F3F2EF;--line:#E4E2DD;--line-strong:#D8D5CF}
+html,body{background:#FAF9F7!important;color:#30343A!important}
+body{background:#FAF9F7!important}
+header,.site-header{background:#FFFFFF!important;border-bottom:1px solid #E4E2DD!important}
+main{background:transparent!important}
+.panel,.explain,.score-method,.table-wrap{background:#FFFFFF!important;border-color:#E2E0DB!important;box-shadow:none!important}
+.note,.source,.intro{background:#F5F4F1!important;color:#4D4B47!important}
+.numbered-list>li{background:#FFFFFF!important;border-color:#E7E5E0!important}
+table{background:#FFFFFF!important}
+td{background:#FFFFFF!important;color:#30343A!important;border-bottom-color:#E4E2DD!important}
+tbody tr:nth-child(even) td{background:#F5F4F1!important}
+tbody tr:hover td{background:#F0EFEB!important}
+th,.overall-table .group-head,.overall-table .sub-head{background:#30343A!important;color:#FFFFFF!important}
+.score-item{background:#F5F4F1!important;border-color:#E2E0DB!important}
+.score-total{background:#EEECE7!important;border-color:#D8D5CF!important}
+.period-control select{background:#FFFFFF!important;border-color:#D8D5CF!important}
+
+
+
+/* Fixed navigation system: distinct top bar and persistent ranking subnav */
+:root{--fixed-main-height:56px;--fixed-sub-height:0px}
+html{scroll-padding-top:calc(var(--fixed-main-height) + var(--fixed-sub-height) + 12px)!important}
+.fixed-navigation{position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:1000!important;background:#30343A!important;box-shadow:0 2px 8px rgba(20,24,28,.16)!important}
+.fixed-navigation .primary-nav{display:flex!important;align-items:stretch!important;justify-content:space-between!important;gap:0!important;width:min(100% - 24px,960px)!important;margin:0 auto!important;padding:0!important;background:#30343A!important;border:0!important;border-bottom:1px solid #55585C!important;overflow:visible!important}
+.fixed-navigation .primary-nav a{flex:1 1 0!important;min-width:0!important;padding:17px 4px 15px!important;margin:0!important;text-align:center!important;background:transparent!important;color:#E9E7E2!important;border:0!important;border-bottom:3px solid transparent!important;border-radius:0!important;box-shadow:none!important;text-decoration:none!important;font-size:clamp(.65rem,2.65vw,.86rem)!important;font-weight:680!important;white-space:nowrap!important}
+.fixed-navigation .primary-nav a[aria-current="page"]{background:transparent!important;color:#FFFFFF!important;border-bottom-color:#B69B79!important}
+.fixed-navigation .quick-nav{display:flex!important;align-items:stretch!important;justify-content:flex-start!important;flex-wrap:nowrap!important;gap:0!important;width:100%!important;margin:0!important;padding:0 max(12px,calc((100% - 960px)/2))!important;background:#EAE8E3!important;border:0!important;border-bottom:1px solid #D7D4CE!important;overflow-x:auto!important;scrollbar-width:none!important}
+.fixed-navigation .quick-nav a{flex:none!important;display:block!important;padding:12px 18px 10px!important;background:transparent!important;color:#55524D!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;text-decoration:none!important;font-size:.82rem!important;font-weight:680!important;white-space:nowrap!important}
+.fixed-navigation .quick-nav a:hover,.fixed-navigation .quick-nav a:focus-visible{color:#30343A!important;border-bottom-color:#A28B70!important;background:transparent!important}
+body{padding-top:var(--fixed-main-height)!important}
+header,.site-header{position:relative!important}
+@media(max-width:520px){.fixed-navigation .primary-nav a{padding:15px 2px 13px!important;font-size:clamp(.62rem,2.5vw,.76rem)!important}.fixed-navigation .quick-nav a{padding:11px 13px 9px!important;font-size:.77rem!important}}
+
+</style></head><body>
+<div class="fixed-navigation">
+<nav class="primary-nav" aria-label="Главные разделы"><a href="../ranking/">Рейтинги</a><a href="../cities/" aria-current="page">Города</a><a href="../rules/">Правила сервера</a></nav>
+</div>
+<header><div class="wrap head"><div class="eyebrow">LA 275 · PORTAL</div><h1>Распределение городов</h1><div class="subtitle">Порядок определения рейтинга и действующие правила распределения</div></div></header>
 <main class="wrap"><div class="intro">На этой странице собраны порядок определения рейтинга альянсов и действующие правила распределения городов.</div>
-<section class="section"><div class="section-head"><div><h2>Общий порядок</h2><div class="lead">Как формируется рейтинг для распределения</div></div><span class="index">01</span></div><div class="panel"><ol class="numbered-list"><li>Еженедельный рейтинг обновляется по воскресеньям по итогам прошедшей недели.</li><li>В период Эры Возрождения учитываются КВК, рейтинг альянса в Эре и другие рейтинговые события Эры, которые могут повлиять на положение альянса в рейтинге Эры.</li><li>По завершении Эры НАП определит, на основании какого рейтинга будет проводиться распределение городов. Решение и дальнейший порядок будут объявлены отдельно.</li></ol></div><div class="note"><strong>Важно:</strong> изменение критерия определения места альянса не меняет действующие правила распределения: количество городов, гарантии, допустимые уровни и очерёдность выбора.</div></section>
-<section class="section"><div class="section-head"><div><h2>Общий порядок распределения</h2><div class="lead">Условия допуска и количество городов</div></div><span class="index">02</span></div><div class="note"><strong>Ограничение для топ-7:</strong> нельзя одновременно владеть двумя городами одного уровня среди городов 3–6 уровней. Ограничение не распространяется на города 1-го и 2-го уровней.</div><h3 style="font-size:1.02rem;margin:18px 0 9px">Доступ к городам и гарантии</h3><div class="table-wrap"><table class="compact-table access-table"><thead><tr><th>Уровень</th><th>Кто может взять</th><th>Гарантия</th></tr></thead><tbody><tr><td>6 ур.</td><td>Топ 1–3</td><td class="yes">✓</td></tr><tr><td>5 ур.</td><td>Топ 1–4</td><td class="yes">✓</td></tr><tr><td>4 ур.</td><td>Топ 1–7</td><td class="yes">✓</td></tr><tr><td>3 ур.</td><td>Топ 1–12</td><td class="yes">✓</td></tr><tr><td>2 ур.</td><td>Топ 1–19</td><td class="no">—</td></tr><tr><td>1 ур.</td><td>Топ 4 и ниже</td><td class="no">—</td></tr></tbody></table></div><p class="caption">Топ-20 и ниже не берут города 2-го уровня. Топ-1–3 не берут города 1-го уровня.</p></section>
-<section class="section"><div class="section-head"><div><h2>Количество городов по месту</h2><div class="lead">Максимальное количество городов</div></div><span class="index">03</span></div><div class="panel"><ul><li>Топ 1–7 — до 5 городов.</li><li>Топ 8–12 — до 4 городов.</li><li>Топ 13–19 — до 3 городов.</li><li>Топ 20 и ниже — до 2 городов.</li></ul></div></section>
-<section class="section"><div class="section-head"><div><h2>Приоритет выбора городов 6 уровня</h2><div class="lead">Очередность между альянсами топ-3</div></div><span class="index">04</span></div><div class="panel"><p style="margin:0 0 8px">Три города 6 уровня распределяются по очереди между топ-3:</p><ol class="numbered-list"><li>Топ-1 выбирает первым — берёт город с нужным ему бафом.</li><li>Топ-2 выбирает вторым — из двух оставшихся.</li><li>Топ-3 получает последний оставшийся город.</li></ol></div></section>
+<section class="section"><div class="section-head"><div><h2>Общий порядок</h2><div class="lead">Как формируется рейтинг для распределения</div></div><span class="index">1</span></div><div class="panel"><ol class="numbered-list"><li>Еженедельный рейтинг обновляется по воскресеньям по итогам прошедшей недели.</li><li>В период Эры Возрождения учитываются КВК, рейтинг альянса в Эре и другие рейтинговые события Эры, которые могут повлиять на положение альянса в рейтинге Эры.</li><li>По завершении Эры НАП определит, на основании какого рейтинга будет проводиться распределение городов. Решение и дальнейший порядок будут объявлены отдельно.</li></ol></div><div class="note"><strong>Важно:</strong> изменение критерия определения места альянса не меняет действующие правила распределения: количество городов, гарантии, допустимые уровни и очерёдность выбора.</div></section>
+<section class="section"><div class="section-head"><div><h2>Общий порядок распределения</h2><div class="lead">Условия допуска и количество городов</div></div><span class="index">2</span></div><div class="note"><strong>Ограничение для топ-7:</strong> нельзя одновременно владеть двумя городами одного уровня среди городов 3–6 уровней. Ограничение не распространяется на города 1-го и 2-го уровней.</div><h3 style="font-size:1.02rem;margin:18px 0 9px">Доступ к городам и гарантии</h3><div class="table-wrap"><table class="compact-table access-table"><thead><tr><th>Уровень</th><th>Кто может взять</th><th>Гарантия</th></tr></thead><tbody><tr><td>6 ур.</td><td>Топ 1–3</td><td class="yes">✓</td></tr><tr><td>5 ур.</td><td>Топ 1–4</td><td class="yes">✓</td></tr><tr><td>4 ур.</td><td>Топ 1–7</td><td class="yes">✓</td></tr><tr><td>3 ур.</td><td>Топ 1–12</td><td class="yes">✓</td></tr><tr><td>2 ур.</td><td>Топ 1–19</td><td class="no">—</td></tr><tr><td>1 ур.</td><td>Топ 4 и ниже</td><td class="no">—</td></tr></tbody></table></div><p class="caption">Топ-20 и ниже не берут города 2-го уровня. Топ-1–3 не берут города 1-го уровня.</p></section>
+<section class="section"><div class="section-head"><div><h2>Количество городов по месту</h2><div class="lead">Максимальное количество городов</div></div><span class="index">3</span></div><div class="panel"><ul><li>Топ 1–7 — до 5 городов.</li><li>Топ 8–12 — до 4 городов.</li><li>Топ 13–19 — до 3 городов.</li><li>Топ 20 и ниже — до 2 городов.</li></ul></div></section>
+<section class="section"><div class="section-head"><div><h2>Приоритет выбора городов 6 уровня</h2><div class="lead">Очередность между альянсами топ-3</div></div><span class="index">4</span></div><div class="panel"><p style="margin:0 0 8px">Три города 6 уровня распределяются по очереди между топ-3:</p><ol class="numbered-list"><li>Топ-1 выбирает первым — берёт город с нужным ему бафом.</li><li>Топ-2 выбирает вторым — из двух оставшихся.</li><li>Топ-3 получает последний оставшийся город.</li></ol></div></section>
 <section class="section"><div class="section-head"><div><h2>Допустимые уровни городов по месту в рейтинге</h2><div class="lead">Отметка показывает, на какой уровень города претендует место</div></div><span class="index">05</span></div><div class="table-wrap"><table class="compact-table"><thead><tr><th>Место</th><th>6 ур.</th><th>5 ур.</th><th>4 ур.</th><th>3 ур.</th><th>2 ур.</th><th>1 ур.</th></tr></thead><tbody>
 <tr><td>Топ 1</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="no">—</td></tr>
 <tr><td>Топ 2</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="no">—</td></tr>
