@@ -95,6 +95,98 @@ tbody tr:nth-child(-n+3) td:first-child,.rank-cell,.yes{color:#8B755B;font-weigh
 .yes{color:#8B755B}.no{color:#9A9690}
 @media(max-width:600px){.primary-nav a{border-radius:0}.table-wrap{border-radius:0}}
 
+/* Shared calm editorial layout: match the Rules page across all sections */
+:root{--ink:#30343A;--muted:#77746E;--line:#D7D4CE;--line-strong:#C9C5BE;--surface:#FAF9F7;--surface-soft:#EAE8E3;--accent:#A28B70;--accent-soft:#E8E5DF}
+body{background:#F1F0ED!important;color:var(--ink)!important}
+.site-header,header{background:#F8F7F4!important;border-bottom:1px solid var(--line)!important}
+.wrap{max-width:900px!important}
+.eyebrow{color:var(--muted)!important}
+h1,h2,.section h2{color:var(--ink)!important}
+.subtitle,.section-lead,.lead{color:var(--muted)!important}
+.primary-nav{display:flex!important;justify-content:space-between!important;gap:0!important;margin-top:22px!important;padding:0!important;background:transparent!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;overflow-x:auto}
+.primary-nav a{flex:1 1 0!important;display:block!important;text-align:center!important;padding:12px 8px!important;background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;box-shadow:none!important;color:var(--muted)!important;font-size:.86rem!important;font-weight:680!important;white-space:nowrap!important}
+.primary-nav a[aria-current=page]{background:transparent!important;color:var(--ink)!important;border-bottom:2px solid var(--accent)!important}
+main{padding-top:23px!important}
+.intro{color:#56534e!important;border-color:var(--line)!important}
+.section{border-bottom:1px solid var(--line)!important}
+.section-index,.index{background:transparent!important;border:0!important;border-radius:0!important;color:var(--accent)!important;padding:2px 0!important;font-size:.72rem!important}
+.source,.explain,.panel,.score-method{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:8px 0!important;color:#5f5b55!important}
+.source{border-left:2px solid var(--accent)!important;padding:8px 12px!important;background:#EAE8E3!important}
+.explain{border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.explain-title,.score-method-title{color:var(--ink)!important}
+.note{background:#EAE8E3!important;border-left:2px solid var(--accent)!important;color:#514e49!important}
+.table-wrap{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow-x:auto}
+table{background:var(--surface)!important;border-collapse:collapse!important}
+th{background:#30343A!important;color:#F8F7F4!important;border:0!important;border-bottom:1px solid #55585c!important;font-weight:650!important}
+td{background:#FAF9F7!important;color:#30343A!important;border:0!important;border-bottom:1px solid #D7D4CE!important;font-weight:550!important}
+tbody tr:nth-child(even) td{background:#EAE8E3!important}
+tbody tr:hover td{background:#E3E0DA!important}
+.tag-cell{color:#30343A!important}
+.rank-cell{color:#A28B70!important}
+.overall-table .group-head,.overall-table .sub-head{background:#30343A!important;color:#F8F7F4!important}
+.overall-table .total-col{color:#30343A!important;font-weight:800!important}
+.summary,.caption,.foot,footer{color:var(--muted)!important}
+.quick-nav{border:0!important;border-bottom:1px solid var(--line)!important;padding:0 0 12px!important;gap:8px!important}
+.quick-nav a{background:transparent!important;border:1px solid var(--line)!important;border-radius:0!important;color:#5c5852!important;padding:7px 11px!important}
+.quick-nav a:hover{background:#EAE8E3!important;color:var(--ink)!important}
+.score-item{background:#EAE8E3!important;border:0!important;border-radius:0!important}
+.score-item b,.score-total b{color:var(--ink)!important}
+.score-total{background:#DDD9D1!important;border:0!important}
+.error{border:1px solid #c9a9a0!important;background:#f4eae6!important;color:#744f45!important;border-radius:0!important}
+@media(max-width:520px){.primary-nav a{font-size:.77rem!important;padding:11px 3px!important}.wrap{width:calc(100% - 24px)!important}.section{padding:19px 0 21px!important}}
+
+
+
+/* Final trial: one consistent, quiet three-tab navigation */
+.primary-nav{display:flex!important;justify-content:space-between!important;gap:0!important;margin-top:22px!important;padding:0!important;background:transparent!important;border:0!important;border-bottom:1px solid #D7D4CE!important;border-radius:0!important;overflow-x:auto!important}
+.primary-nav a{flex:1 1 0!important;min-width:0!important;display:block!important;text-align:center!important;padding:12px 5px!important;background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;box-shadow:none!important;color:#77746E!important;text-decoration:none!important;font-size:clamp(.68rem,2.7vw,.86rem)!important;font-weight:680!important;white-space:nowrap!important}
+.primary-nav a[aria-current=page]{background:transparent!important;color:#30343A!important;border-bottom:2px solid #A28B70!important}
+@media(max-width:520px){.primary-nav{margin-top:16px!important}.primary-nav a{padding:11px 2px!important;font-size:clamp(.66rem,2.55vw,.78rem)!important}}
+
+
+
+/* Numbered explanations: compact left column, text aligned on one baseline */
+.panel ol,.panel ul{list-style:none!important;counter-reset:city-step;margin:0!important;padding:0!important}
+.panel ol{counter-reset:city-step}
+.panel ol li{counter-increment:city-step;display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:10px;align-items:start;padding:9px 0!important;border-bottom:1px solid #D7D4CE;line-height:1.55}
+.panel ol li:last-child{border-bottom:0}
+.panel ol li::before{content:counter(city-step,decimal-leading-zero);color:#A28B70;font-size:.76rem;font-weight:800;font-variant-numeric:tabular-nums;padding-top:2px}
+.panel ul{counter-reset:city-bullet}
+.panel ul li{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:10px;padding:8px 0!important;border-bottom:1px solid #D7D4CE;line-height:1.5}
+.panel ul li:last-child{border-bottom:0}
+.panel ul li::before{content:"—";color:#A28B70;font-weight:800}
+.panel{background:#FAF9F7!important;border:0!important;border-top:1px solid #D7D4CE!important;border-bottom:1px solid #D7D4CE!important;padding:10px 0!important;color:#4D4B47!important}
+.note{background:#EAE8E3!important;border-left:2px solid #A28B70!important;color:#514E49!important;padding:11px 13px!important}
+.table-wrap{border:0!important;border-top:1px solid #D7D4CE!important;border-bottom:1px solid #D7D4CE!important;border-radius:0!important;box-shadow:none!important}
+th{background:#30343A!important;color:#F8F7F4!important;border:0!important;font-weight:650!important}
+td{background:#FAF9F7!important;color:#30343A!important;border:0!important;border-bottom:1px solid #D7D4CE!important}
+tr:nth-child(even) td{background:#EAE8E3!important}
+.yes{color:#8B755B!important}.no{color:#9A9690!important}
+
+
+/* Unified three-tab navigation across all portal pages */
+.primary-nav{
+ display:flex!important;justify-content:space-between!important;gap:0!important;
+ margin-top:22px!important;padding:0!important;background:transparent!important;
+ border:0!important;border-bottom:1px solid #D7D4CE!important;border-radius:0!important;
+ overflow:visible!important;
+}
+.primary-nav a{
+ flex:1 1 0!important;min-width:0!important;display:block!important;
+ text-align:center!important;padding:12px 4px!important;background:transparent!important;
+ border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;
+ box-shadow:none!important;color:#77746E!important;text-decoration:none!important;
+ font-size:clamp(.65rem,2.65vw,.86rem)!important;font-weight:680!important;
+ white-space:nowrap!important;
+}
+.primary-nav a[aria-current="page"]{
+ background:transparent!important;color:#30343A!important;
+ border-bottom:2px solid #A28B70!important;
+}
+@media(max-width:380px){
+ .primary-nav a{font-size:.64rem!important;padding:11px 2px!important}
+}
+
 </style></head><body><header><div class="wrap head"><div class="eyebrow">LA 275 · PORTAL</div><h1>Распределение городов</h1><div class="subtitle">Порядок определения рейтинга и действующие правила распределения</div><nav class="primary-nav" aria-label="Главные разделы"><a href="../ranking/">Рейтинги</a><a href="../cities/" aria-current="page">Города</a><a href="../rules/">Правила сервера</a></nav></div></header>
 <main class="wrap"><div class="intro">На этой странице собраны порядок определения рейтинга альянсов и действующие правила распределения городов.</div>
 <section class="section"><div class="section-head"><div><h2>Общий порядок</h2><div class="lead">Как формируется рейтинг для распределения</div></div><span class="index">01</span></div><div class="panel"><ol><li>Еженедельный рейтинг обновляется по воскресеньям по итогам прошедшей недели.</li><li>В период Эры Возрождения учитываются КВК, рейтинг альянса в Эре и другие рейтинговые события Эры, которые могут повлиять на положение альянса в рейтинге Эры.</li><li>По завершении Эры НАП определит, на основании какого рейтинга будет проводиться распределение городов. Решение и дальнейший порядок будут объявлены отдельно.</li></ol></div><div class="note"><strong>Важно:</strong> изменение критерия определения места альянса не меняет действующие правила распределения: количество городов, гарантии, допустимые уровни и очерёдность выбора.</div></section>
