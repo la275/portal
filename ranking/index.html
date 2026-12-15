@@ -249,6 +249,70 @@ tbody tr:nth-child(-n+3) td:first-child,.rank-cell,.yes{color:#8B755B;font-weigh
 .yes{color:#8B755B}.no{color:#9A9690}
 @media(max-width:600px){.primary-nav a{border-radius:0}.table-wrap{border-radius:0}}
 
+/* Shared calm editorial layout: match the Rules page across all sections */
+:root{--ink:#30343A;--muted:#77746E;--line:#D7D4CE;--line-strong:#C9C5BE;--surface:#FAF9F7;--surface-soft:#EAE8E3;--accent:#A28B70;--accent-soft:#E8E5DF}
+body{background:#F1F0ED!important;color:var(--ink)!important}
+.site-header,header{background:#F8F7F4!important;border-bottom:1px solid var(--line)!important}
+.wrap{max-width:900px!important}
+.eyebrow{color:var(--muted)!important}
+h1,h2,.section h2{color:var(--ink)!important}
+.subtitle,.section-lead,.lead{color:var(--muted)!important}
+.primary-nav{display:flex!important;justify-content:space-between!important;gap:0!important;margin-top:22px!important;padding:0!important;background:transparent!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;overflow-x:auto}
+.primary-nav a{flex:1 1 0!important;display:block!important;text-align:center!important;padding:12px 8px!important;background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;box-shadow:none!important;color:var(--muted)!important;font-size:.86rem!important;font-weight:680!important;white-space:nowrap!important}
+.primary-nav a[aria-current=page]{background:transparent!important;color:var(--ink)!important;border-bottom:2px solid var(--accent)!important}
+main{padding-top:23px!important}
+.intro{color:#56534e!important;border-color:var(--line)!important}
+.section{border-bottom:1px solid var(--line)!important}
+.section-index,.index{background:transparent!important;border:0!important;border-radius:0!important;color:var(--accent)!important;padding:2px 0!important;font-size:.72rem!important}
+.source,.explain,.panel,.score-method{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:8px 0!important;color:#5f5b55!important}
+.source{border-left:2px solid var(--accent)!important;padding:8px 12px!important;background:#EAE8E3!important}
+.explain{border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.explain-title,.score-method-title{color:var(--ink)!important}
+.note{background:#EAE8E3!important;border-left:2px solid var(--accent)!important;color:#514e49!important}
+.table-wrap{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow-x:auto}
+table{background:var(--surface)!important;border-collapse:collapse!important}
+th{background:#30343A!important;color:#F8F7F4!important;border:0!important;border-bottom:1px solid #55585c!important;font-weight:650!important}
+td{background:#FAF9F7!important;color:#30343A!important;border:0!important;border-bottom:1px solid #D7D4CE!important;font-weight:550!important}
+tbody tr:nth-child(even) td{background:#EAE8E3!important}
+tbody tr:hover td{background:#E3E0DA!important}
+.tag-cell{color:#30343A!important}
+.rank-cell{color:#A28B70!important}
+.overall-table .group-head,.overall-table .sub-head{background:#30343A!important;color:#F8F7F4!important}
+.overall-table .total-col{color:#30343A!important;font-weight:800!important}
+.summary,.caption,.foot,footer{color:var(--muted)!important}
+.quick-nav{border:0!important;border-bottom:1px solid var(--line)!important;padding:0 0 12px!important;gap:8px!important}
+.quick-nav a{background:transparent!important;border:1px solid var(--line)!important;border-radius:0!important;color:#5c5852!important;padding:7px 11px!important}
+.quick-nav a:hover{background:#EAE8E3!important;color:var(--ink)!important}
+.score-item{background:#EAE8E3!important;border:0!important;border-radius:0!important}
+.score-item b,.score-total b{color:var(--ink)!important}
+.score-total{background:#DDD9D1!important;border:0!important}
+.error{border:1px solid #c9a9a0!important;background:#f4eae6!important;color:#744f45!important;border-radius:0!important}
+@media(max-width:520px){.primary-nav a{font-size:.77rem!important;padding:11px 3px!important}.wrap{width:calc(100% - 24px)!important}.section{padding:19px 0 21px!important}}
+
+
+
+/* Final trial: one consistent, quiet three-tab navigation */
+.primary-nav{display:flex!important;justify-content:space-between!important;gap:0!important;margin-top:22px!important;padding:0!important;background:transparent!important;border:0!important;border-bottom:1px solid #D7D4CE!important;border-radius:0!important;overflow-x:auto!important}
+.primary-nav a{flex:1 1 0!important;min-width:0!important;display:block!important;text-align:center!important;padding:12px 5px!important;background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;box-shadow:none!important;color:#77746E!important;text-decoration:none!important;font-size:clamp(.68rem,2.7vw,.86rem)!important;font-weight:680!important;white-space:nowrap!important}
+.primary-nav a[aria-current=page]{background:transparent!important;color:#30343A!important;border-bottom:2px solid #A28B70!important}
+@media(max-width:520px){.primary-nav{margin-top:16px!important}.primary-nav a{padding:11px 2px!important;font-size:clamp(.66rem,2.55vw,.78rem)!important}}
+
+
+
+/* Inline step numbers for explanatory lists */
+.steps{list-style:none!important;counter-reset:rank-step;margin:0!important;padding:0!important}
+.steps li{counter-increment:rank-step;display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:10px;align-items:start;padding:7px 0!important;border-bottom:1px solid #D7D4CE;line-height:1.5}
+.steps li:last-child{border-bottom:0}
+.steps li::before{content:counter(rank-step,decimal-leading-zero);color:#A28B70;font-size:.76rem;font-weight:800;font-variant-numeric:tabular-nums;padding-top:2px}
+
+
+/* Weekly rating history selector */
+.period-control{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.period-control label{font-size:.78rem;color:#77746E;font-weight:700}
+.period-control select{appearance:auto;min-width:190px;max-width:100%;padding:8px 30px 8px 10px;border:1px solid #C9C6C0;border-radius:4px;background:#FAF9F7;color:#30343A;font-family:inherit;font-size:.84rem;font-weight:600;cursor:pointer}
+.period-status{font-size:.72rem;color:#77746E}
+@media(max-width:600px){.period-control{gap:7px}.period-control label{width:100%}.period-control select{width:100%;font-size:.82rem}.period-status{font-size:.68rem}}
+
 </style>
 </head>
 <body>
@@ -257,7 +321,11 @@ tbody tr:nth-child(-n+3) td:first-child,.rank-cell,.yes{color:#8B755B;font-weigh
   <div class="eyebrow">LA 275 · PORTAL</div>
   <h1>Рейтинг альянсов</h1>
   <div class="subtitle">КВК и Эра Возрождения</div>
-  <div class="date" id="date">Данные на 13 декабря</div>
+  <div class="period-control">
+   <label for="periodSelect">Дата рейтинга</label>
+   <select id="periodSelect" aria-label="Выбрать дату рейтинга"><option>Загрузка дат…</option></select>
+   <span class="period-status" id="periodStatus">Последнее опубликованное обновление</span>
+  </div>
   <nav class="primary-nav" aria-label="Главные разделы">
    <a href="../ranking/" aria-current="page">Рейтинги</a>
    <a href="../cities/">Города</a>
@@ -346,11 +414,8 @@ tbody tr:nth-child(-n+3) td:first-child,.rank-cell,.yes{color:#8B755B;font-weigh
 <script>
 const fmt=n=>Number(n||0).toLocaleString('ru-RU');
 const pointsForRank=rank=>Math.max(0,101-Number(rank));
-async function init(){
- const response=await fetch('./data.json?v=5',{cache:'no-store'});
- if(!response.ok)throw new Error('Не удалось загрузить data.json ('+response.status+').');
- const data=await response.json();
- document.getElementById('date').textContent='Данные на '+data.date;
+let periods=[];
+function renderRating(data){
  const kvk=[...data.kvkRows].sort((a,b)=>Number(a.rank)-Number(b.rank));
  const era=[...data.eraRows].sort((a,b)=>Number(a.rank)-Number(b.rank));
  const kvkByTag=new Map(kvk.map((row,index)=>[row.tag,{...row,rank:Number(row.rank||index+1)}]));
@@ -376,9 +441,37 @@ async function init(){
  document.getElementById('kvkSummary').textContent=`В ТОП-100: ${playerCount} игроков сервера · ${kvk.length} альянсов.`;
  document.getElementById('eraSummary').textContent=`В ТОП-500: ${era.length} альянсов сервера.`;
  document.getElementById('overallSummary').textContent=`В рейтинге: ${overall.length} альянсов сервера.`;
+ document.querySelector('.foot').textContent=`Сервер 275 · данные на ${data.date}`;
+}
+async function loadPeriod(date){
+ const period=periods.find(item=>item.date===date);
+ if(!period) return;
+ const status=document.getElementById('periodStatus');
+ status.textContent='Загрузка рейтинга…';
+ try{
+  const response=await fetch('./'+period.file+'?v='+encodeURIComponent(period.date),{cache:'no-store'});
+  if(!response.ok) throw new Error('HTTP '+response.status);
+  const data=await response.json();
+  renderRating(data);
+  document.getElementById('periodStatus').textContent=period.date===periods[0].date?'Последнее опубликованное обновление':'Архивный рейтинг';
+ }catch(error){
+  status.textContent='Не удалось загрузить данные. Проверьте файл выбранной даты.';
+ }
+}
+async function init(){
+ const response=await fetch('./periods.json?v=1',{cache:'no-store'});
+ if(!response.ok) throw new Error('Не удалось загрузить список дат ('+response.status+').');
+ const list=await response.json();
+ periods=(list.periods||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
+ if(!periods.length) throw new Error('Список дат пока пуст.');
+ const select=document.getElementById('periodSelect');
+ select.innerHTML=periods.map((item,index)=>`<option value="${item.date}">${item.label}${index===0?' · актуальный':''}</option>`).join('');
+ select.value=periods[0].date;
+ select.addEventListener('change',()=>loadPeriod(select.value));
+ await loadPeriod(periods[0].date);
 }
 init().catch(error=>{
- const message=document.createElement('div');message.className='error';message.textContent='Не удалось загрузить данные. Проверьте, что data.json находится рядом с index.html. '+error.message;
+ const message=document.createElement('div');message.className='error';message.textContent='Не удалось загрузить список рейтингов. '+error.message;
  document.querySelector('main').prepend(message);
 });
 </script>
