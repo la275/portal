@@ -32,15 +32,15 @@ td:first-child{color:var(--gold);width:30px}
 .num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
 .pct{font-weight:750;color:#548d79;font-variant-numeric:tabular-nums;white-space:nowrap}
 .summary-table th:nth-child(1){width:4%}
-.summary-table th:nth-child(2){width:9%}
-.summary-table th:nth-child(3){width:17%}
-.summary-table th:nth-child(4){width:15%}
-.summary-table th:nth-child(5){width:12%}
-.summary-table th:nth-child(6){width:43%;text-align:right}
+.summary-table th:nth-child(2){width:10%}
+.summary-table th:nth-child(3){width:15%}
+.summary-table th:nth-child(4){width:14%}
+.summary-table th:nth-child(5){width:10%}
+.summary-table th:nth-child(6){width:47%;text-align:right}
 .summary-table td:nth-child(1){padding-left:2px;padding-right:1px;text-align:center}
 .summary-table td:nth-child(2){padding-left:2px;padding-right:2px}
 .summary-table td:nth-child(3),.summary-table td:nth-child(4){text-align:center}
-.summary-table td:nth-child(6){text-align:right;font-size:10px;white-space:nowrap;overflow-wrap:normal;word-break:normal;letter-spacing:-.045em}
+.summary-table td:nth-child(6){text-align:right;font-size:10px;white-space:nowrap;overflow-wrap:normal;word-break:normal;letter-spacing:-.055em;padding-left:2px;padding-right:5px}
 .analytics{display:grid;grid-template-columns:minmax(210px,280px) 1fr;gap:22px;align-items:center;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:transparent}
 .donut{width:min(230px,60vw);aspect-ratio:1;border-radius:50%;margin:auto;background:conic-gradient(#d9aa52 0.000% 33.904%, #bd5b63 33.904% 57.280%, #4a9bd2 57.280% 69.675%, #b18bd8 69.675% 75.506%, #8eabc5 75.506% 80.504%, #d28b62 80.504% 84.310%, #55b8b0 84.310% 87.025%, #8975c6 87.025% 89.733%, #d66e55 89.733% 92.393%, #85b86a 92.393% 94.391%, #c59a48 94.391% 96.318%, #9e9eaf 96.318% 98.223%, #7d9cae 98.223% 99.144%, #6ca9b4 99.144% 100%);position:relative}
 .donut:after{content:"";position:absolute;inset:25%;border-radius:50%;background:var(--paper);border:1px solid var(--line)}
@@ -73,14 +73,14 @@ td:first-child{color:var(--gold);width:30px}
  th{font-size:10px;padding:8px 4px}
  td{padding:8px 4px}
  .summary-table th:nth-child(1){width:4%}
- .summary-table th:nth-child(2){width:9%}
- .summary-table th:nth-child(3){width:17%}
- .summary-table th:nth-child(4){width:15%}
- .summary-table th:nth-child(5){width:12%}
- .summary-table th:nth-child(6){width:43%}
+ .summary-table th:nth-child(2){width:10%}
+ .summary-table th:nth-child(3){width:15%}
+ .summary-table th:nth-child(4){width:14%}
+ .summary-table th:nth-child(5){width:10%}
+ .summary-table th:nth-child(6){width:47%}
  .summary-table td:nth-child(1){padding-left:2px;padding-right:1px;text-align:center}
  .summary-table td:nth-child(2){padding-left:2px;padding-right:2px}
- .summary-table td:nth-child(6){font-size:10px;white-space:nowrap;overflow-wrap:normal;letter-spacing:-.045em}
+ .summary-table td:nth-child(6){font-size:10px;white-space:nowrap;overflow-wrap:normal;letter-spacing:-.055em;padding-left:2px;padding-right:5px}
 
  .analytics{grid-template-columns:1fr;gap:16px;padding:16px 0}
  .donut{width:190px}
@@ -101,7 +101,7 @@ td:first-child{color:var(--gold);width:30px}
 <main class="wrap">
 <header class="hero"><div class="eyebrow">LA 275 · РЕЙТИНГИ СЕРВЕРА</div><h1>МОЩЬ ГЕРОЕВ</h1><div class="subtitle">Состав альянсов и ТОП-100 игроков по мощи</div><div class="date">25 ДЕКАБРЯ 2026</div></header>
 <section><div class="section-head"><h2>Сводка по альянсам</h2><span class="hint">14 альянсов · 100 игроков в ТОП-100</span></div>
-<div class="table-wrap"><table><thead><tr><th>№</th><th>Альянс</th><th>Участников<br>в альянсе</th><th>Участников<br>в ТОП-100</th><th>% в ТОП-100</th><th style="text-align:right">Общая мощь</th></tr></thead><tbody>
+<div class="table-wrap"><table class="summary-table"><thead><tr><th>№</th><th>Альянс</th><th>Участников<br>в альянсе</th><th>Участников<br>в ТОП-100</th><th>% в ТОП-100</th><th style="text-align:right">Общая мощь</th></tr></thead><tbody>
 <tr><td>1</td><td class='tag'>COL</td><td>99</td><td>32</td><td class='pct'>32.3%</td><td class='num'>9 007 249 519</td></tr><tr><td>2</td><td class='tag'>CCCP</td><td>99</td><td>24</td><td class='pct'>24.2%</td><td class='num'>8 231 964 598</td></tr><tr><td>3</td><td class='tag'>ORS</td><td>58</td><td>12</td><td class='pct'>20.7%</td><td class='num'>4 746 395 493</td></tr><tr><td>4</td><td class='tag'>PWNZ</td><td>85</td><td>6</td><td class='pct'>7.1%</td><td class='num'>6 034 900 032</td></tr><tr><td>5</td><td class='tag'>NOX</td><td>95</td><td>3</td><td class='pct'>3.2%</td><td class='num'>5 848 469 341</td></tr><tr><td>6</td><td class='tag'>STBL</td><td>87</td><td>1</td><td class='pct'>1.1%</td><td class='num'>5 205 651 568</td></tr><tr><td>7</td><td class='tag'>VAL</td><td>91</td><td>2</td><td class='pct'>2.2%</td><td class='num'>5 425 514 531</td></tr><tr><td>8</td><td class='tag'>AIR</td><td>98</td><td>1</td><td class='pct'>1.0%</td><td class='num'>5 818 619 829</td></tr><tr><td>9</td><td class='tag'>DRK</td><td>65</td><td>3</td><td class='pct'>4.6%</td><td class='num'>3 828 521 361</td></tr><tr><td>10</td><td class='tag'>MK1</td><td>86</td><td>4</td><td class='pct'>4.7%</td><td class='num'>4 919 438 293</td></tr><tr><td>11</td><td class='tag'>STI</td><td>72</td><td>3</td><td class='pct'>4.2%</td><td class='num'>4 061 544 010</td></tr><tr><td>12</td><td class='tag'>RU7</td><td>84</td><td>2</td><td class='pct'>2.4%</td><td class='num'>4 727 683 837</td></tr><tr><td>13</td><td class='tag'>ELD</td><td>76</td><td>5</td><td class='pct'>6.6%</td><td class='num'>4 125 047 914</td></tr><tr><td>14</td><td class='tag'>ASH</td><td>93</td><td>2</td><td class='pct'>2.2%</td><td class='num'>4 593 913 295</td></tr>
 </tbody></table></div></section>
 <section><div class="section-head"><h2>Доля мощи альянсов в ТОП-100</h2><span class="hint">По суммарной мощи игроков из ТОП-100</span></div>
